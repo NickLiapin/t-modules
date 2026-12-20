@@ -1,7 +1,16 @@
 # t-modules
 
-Модули для терминала: каждый модуль — zip-пакет (`module.toml` + программа).
-Терминал скачивает отсюда только нужные файлы — индекс и выбранный пакет, весь репозиторий не клонируется.
+Modules for the terminal. The terminal's module manager reads `index.json`,
+checks its signature (`index.json.sig`, ed25519) and downloads the packages
+it lists, checking each file's sha256.
 
-Modules for the terminal: each module is a zip package (`module.toml` + its program).
-The terminal fetches only the files it needs — the index and the chosen package — never the whole repository.
+- `packages/<id>/` — packages up to 95 MB
+- larger packages (the browser engine) are attached to a GitHub Release and
+  listed by their full address
+
+Модули для терминала. Менеджер модулей читает `index.json`, проверяет подпись
+и скачивает перечисленные пакеты, сверяя sha256 каждого файла. Большие пакеты
+(движок браузера) лежат во вложениях релиза.
+
+Licence notices for the browser (Chromium/CEF) and the player (libmpv, FFmpeg —
+LGPL, with where to get their source) are inside each package.

@@ -1,0 +1,112 @@
+{
+  "format": 1,
+  "name": "t-modules",
+  "modules": [
+    {
+      "id": "snake",
+      "version": "1.1.0",
+      "tier": "wasm",
+      "speaks": "module",
+      "name": {
+        "en": "Snake",
+        "ru": "Змейка"
+      },
+      "about": {
+        "en": "The classic game: eat apples, do not hit the walls or yourself.",
+        "ru": "Та самая игра: ешь яблоки, не врезайся в стены и в себя."
+      },
+      "author": "",
+      "permissions": [],
+      "files": [
+        {
+          "target": "any",
+          "url": "packages/snake/snake-1.1.0-any.zip",
+          "size": 44481,
+          "sha256": "c581227d5cc5a660967df7d013c202abfb3785d2f191bf9c8b7f8007b501a7a5",
+          "unpacked": 125872
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "version": "1.0.0",
+      "tier": "wasm",
+      "speaks": "module",
+      "name": {
+        "en": "Clock",
+        "ru": "Часы"
+      },
+      "about": {
+        "en": "The time and the date in five skins: dial, digits, cards, words and rain.",
+        "ru": "Время и дата в пяти видах: циферблат, цифры, карточки, слова и дождь."
+      },
+      "author": "",
+      "permissions": [],
+      "files": [
+        {
+          "target": "any",
+          "url": "packages/clock/clock-1.0.0-any.zip",
+          "size": 300445,
+          "sha256": "55050c1f9e5a14df7d78671c1dbff47d63b9be5802c0e97777e33fc7668b3652",
+          "unpacked": 763339
+        }
+      ]
+    },
+    {
+      "id": "player",
+      "version": "1.0.0",
+      "tier": "native",
+      "speaks": "player",
+      "name": {
+        "en": "Player",
+        "ru": "Плеер"
+      },
+      "about": {
+        "en": "Video and music in a window of the terminal (libmpv and FFmpeg, LGPL).",
+        "ru": "Видео и музыка в окне терминала (libmpv и FFmpeg, LGPL)."
+      },
+      "author": "",
+      "permissions": [
+        "network",
+        "audio"
+      ],
+      "files": [
+        {
+          "target": "macos-arm64",
+          "url": "packages/player/player-1.0.0-macos-arm64.zip",
+          "size": 13669421,
+          "sha256": "ac20081f15450e5b983dda56763fca0ee33e9eb3fd0b4fb6239592e618b18630",
+          "unpacked": 28575924
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "version": "1.0.0",
+      "tier": "native",
+      "speaks": "browser",
+      "name": {
+        "en": "Browser",
+        "ru": "Браузер"
+      },
+      "about": {
+        "en": "Web pages in a window of the terminal (Chromium, through CEF).",
+        "ru": "Веб-страницы в окне терминала (Chromium через CEF)."
+      },
+      "author": "",
+      "permissions": [
+        "network",
+        "audio"
+      ],
+      "files": [
+        {
+          "target": "macos-arm64",
+          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.0-macos-arm64.zip",
+          "size": 161298668,
+          "sha256": "74819b92758668478e0f6c00066082fdc81197f11dcfc50373efe49a309eb0a8",
+          "unpacked": 365067932
+        }
+      ]
+    }
+  ]
+}
