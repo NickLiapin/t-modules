@@ -117,6 +117,42 @@
           "unpacked": 365067932
         }
       ]
+    },
+    {
+      "id": "cube",
+      "version": "1.0.0",
+      "tier": "game",
+      "speaks": "module",
+      "name": {
+        "en": "Cube",
+        "ru": "Куб"
+      },
+      "about": {
+        "en": "A lit 3D cube drawn on the GPU: orbit it with the arrow keys.",
+        "ru": "Освещённый 3D-куб, нарисованный на видеокарте: вращайте его стрелками."
+      },
+      "author": "",
+      "permissions": [
+        "gpu"
+      ],
+      "api": 1,
+      "api_minor": 2,
+      "files": [
+        {
+          "target": "macos-arm64",
+          "url": "packages/cube/cube-1.0.0-macos-arm64.zip",
+          "size": 1676653,
+          "sha256": "9e92aa2bc126b0d0a485ea1bef9068e389ac34064566444b3b7c784e66e29d78",
+          "unpacked": 3583926
+        },
+        {
+          "target": "macos-x86_64",
+          "url": "packages/cube/cube-1.0.0-macos-x86_64.zip",
+          "size": 1771914,
+          "sha256": "01efe94a9a08d1fead152d8cd27b37bc3dc94f37a78d0a72eed85055c8070737",
+          "unpacked": 3740535
+        }
+      ]
     }
   ]
 }
