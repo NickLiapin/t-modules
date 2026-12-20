@@ -29,7 +29,7 @@
     },
     {
       "id": "clock",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "wasm",
       "speaks": "module",
       "name": {
@@ -45,10 +45,10 @@
       "files": [
         {
           "target": "any",
-          "url": "packages/clock/clock-1.0.0-any.zip",
-          "size": 300445,
-          "sha256": "55050c1f9e5a14df7d78671c1dbff47d63b9be5802c0e97777e33fc7668b3652",
-          "unpacked": 763339
+          "url": "packages/clock/clock-1.0.1-any.zip",
+          "size": 300326,
+          "sha256": "d8da24d20f4911d0f3d009e7874dcd1bfa95c458303c57fcef1f314f91dd0975",
+          "unpacked": 763211
         }
       ]
     },
