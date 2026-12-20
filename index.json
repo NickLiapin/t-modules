@@ -4,7 +4,7 @@
   "modules": [
     {
       "id": "snake",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "tier": "wasm",
       "speaks": "module",
       "name": {
@@ -16,20 +16,24 @@
         "ru": "Та самая игра: ешь яблоки, не врезайся в стены и в себя."
       },
       "author": "",
-      "permissions": [],
+      "permissions": [
+        "audio"
+      ],
+      "api": 1,
+      "api_minor": 1,
       "files": [
         {
           "target": "any",
-          "url": "packages/snake/snake-1.1.0-any.zip",
-          "size": 44481,
-          "sha256": "c581227d5cc5a660967df7d013c202abfb3785d2f191bf9c8b7f8007b501a7a5",
-          "unpacked": 125872
+          "url": "packages/snake/snake-1.2.0-any.zip",
+          "size": 50536,
+          "sha256": "1596d7738a54bae3d2818349e060f36ec025a63f560188307e24dde0f3a85e50",
+          "unpacked": 135990
         }
       ]
     },
     {
       "id": "clock",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tier": "wasm",
       "speaks": "module",
       "name": {
@@ -42,13 +46,15 @@
       },
       "author": "",
       "permissions": [],
+      "api": 1,
+      "api_minor": 1,
       "files": [
         {
           "target": "any",
-          "url": "packages/clock/clock-1.0.1-any.zip",
-          "size": 300326,
-          "sha256": "d8da24d20f4911d0f3d009e7874dcd1bfa95c458303c57fcef1f314f91dd0975",
-          "unpacked": 763211
+          "url": "packages/clock/clock-1.0.2-any.zip",
+          "size": 300401,
+          "sha256": "eb20fcb992003122a1dca843b4f5ed3e54012d48339fd6825541f06d4ae0855c",
+          "unpacked": 763238
         }
       ]
     },
@@ -70,6 +76,8 @@
         "network",
         "audio"
       ],
+      "api": 1,
+      "api_minor": 0,
       "files": [
         {
           "target": "macos-arm64",
@@ -98,6 +106,8 @@
         "network",
         "audio"
       ],
+      "api": 1,
+      "api_minor": 0,
       "files": [
         {
           "target": "macos-arm64",
