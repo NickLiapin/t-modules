@@ -134,7 +134,7 @@
     },
     {
       "id": "cube",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "game",
       "speaks": "module",
       "name": {
@@ -154,17 +154,68 @@
       "files": [
         {
           "target": "macos-arm64",
-          "url": "packages/cube/cube-1.0.0-macos-arm64.zip",
-          "size": 1676653,
-          "sha256": "9e92aa2bc126b0d0a485ea1bef9068e389ac34064566444b3b7c784e66e29d78",
-          "unpacked": 3583926
+          "url": "packages/cube/cube-1.0.1-macos-arm64.zip",
+          "size": 1701420,
+          "sha256": "c167ee9b2e86a334f5b7b0fbc36d63ff1241c3e6d642b99db66af627848a96f1",
+          "unpacked": 3755181
         },
         {
           "target": "macos-x86_64",
-          "url": "packages/cube/cube-1.0.0-macos-x86_64.zip",
-          "size": 1771914,
-          "sha256": "01efe94a9a08d1fead152d8cd27b37bc3dc94f37a78d0a72eed85055c8070737",
-          "unpacked": 3740535
+          "url": "packages/cube/cube-1.0.1-macos-x86_64.zip",
+          "size": 1797109,
+          "sha256": "ed6f58ed1b43d9238a8c40d7de4435b1dfcc857e1e49e0ad8c762547aadd94d1",
+          "unpacked": 3915886
+        }
+      ]
+    },
+    {
+      "id": "nes",
+      "version": "1.0.0",
+      "tier": "game",
+      "speaks": "module",
+      "name": {
+        "en": "NES",
+        "ru": "Денди (NES)"
+      },
+      "about": {
+        "en": "Plays your NES games (.nes files) with the keyboard or a gamepad, with sound and saves.",
+        "ru": "Играет в ваши игры для Денди (файлы .nes) с клавиатуры или геймпада, со звуком и сохранениями."
+      },
+      "author": "",
+      "permissions": [
+        "files",
+        "audio"
+      ],
+      "api": 1,
+      "api_minor": 3,
+      "files": [
+        {
+          "target": "linux-arm64",
+          "url": "packages/nes/nes-1.0.0-linux-arm64.zip",
+          "size": 1404068,
+          "sha256": "1ad6ab6099a9bb7f6ec0e3c482739bfed25072addca144fb499d08479774a2e9",
+          "unpacked": 3760311
+        },
+        {
+          "target": "linux-x86_64",
+          "url": "packages/nes/nes-1.0.0-linux-x86_64.zip",
+          "size": 1458911,
+          "sha256": "e60920b10517d1cd538c5e0ccd96d4880bc84a8053d7adf74c1823a91129985a",
+          "unpacked": 4122008
+        },
+        {
+          "target": "macos-arm64",
+          "url": "packages/nes/nes-1.0.0-macos-arm64.zip",
+          "size": 1310367,
+          "sha256": "0cf7badd9aa201e88ec515d6b14e4c4a41a0624d6aa0486b7e9f6b4bfa8b88a0",
+          "unpacked": 3659591
+        },
+        {
+          "target": "macos-x86_64",
+          "url": "packages/nes/nes-1.0.0-macos-x86_64.zip",
+          "size": 1378779,
+          "sha256": "702a7ad4e2e3036f4267a0f63eb3308fa641dc83867fa512a39d38cbd7d68788",
+          "unpacked": 3795768
         }
       ]
     }
