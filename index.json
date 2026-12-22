@@ -4,7 +4,7 @@
   "modules": [
     {
       "id": "snake",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "tier": "wasm",
       "speaks": "module",
       "name": {
@@ -24,16 +24,16 @@
       "files": [
         {
           "target": "any",
-          "url": "packages/snake/snake-1.2.0-any.zip",
-          "size": 50536,
-          "sha256": "1596d7738a54bae3d2818349e060f36ec025a63f560188307e24dde0f3a85e50",
-          "unpacked": 135990
+          "url": "packages/snake/snake-1.2.1-any.zip",
+          "size": 70942,
+          "sha256": "581efd668cb23cff9aad07a9e3ed5b79b8657f1bf966b1f1beabed7651a294a2",
+          "unpacked": 243436
         }
       ]
     },
     {
       "id": "clock",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tier": "wasm",
       "speaks": "module",
       "name": {
@@ -51,10 +51,10 @@
       "files": [
         {
           "target": "any",
-          "url": "packages/clock/clock-1.0.2-any.zip",
-          "size": 300401,
-          "sha256": "eb20fcb992003122a1dca843b4f5ed3e54012d48339fd6825541f06d4ae0855c",
-          "unpacked": 763238
+          "url": "packages/clock/clock-1.0.3-any.zip",
+          "size": 330036,
+          "sha256": "ac1459d90e95760d59f239987e535744d8d78464e6b5532eed516d4841477eba",
+          "unpacked": 905541
         }
       ]
     },
@@ -134,7 +134,7 @@
     },
     {
       "id": "cube",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "tier": "game",
       "speaks": "module",
       "name": {
@@ -154,23 +154,23 @@
       "files": [
         {
           "target": "macos-arm64",
-          "url": "packages/cube/cube-1.0.1-macos-arm64.zip",
-          "size": 1701420,
-          "sha256": "c167ee9b2e86a334f5b7b0fbc36d63ff1241c3e6d642b99db66af627848a96f1",
-          "unpacked": 3755181
+          "url": "packages/cube/cube-1.0.2-macos-arm64.zip",
+          "size": 1709965,
+          "sha256": "bb439a38c85978dbec9aed311d256394eae59623cd9abb8871249c0d75034df4",
+          "unpacked": 3817836
         },
         {
           "target": "macos-x86_64",
-          "url": "packages/cube/cube-1.0.1-macos-x86_64.zip",
-          "size": 1797109,
-          "sha256": "ed6f58ed1b43d9238a8c40d7de4435b1dfcc857e1e49e0ad8c762547aadd94d1",
-          "unpacked": 3915886
+          "url": "packages/cube/cube-1.0.2-macos-x86_64.zip",
+          "size": 1804727,
+          "sha256": "53edfa088dc501ada61178a8e7739c98995cb4f0a793d0d516eb22baa6be2e15",
+          "unpacked": 3970349
         }
       ]
     },
     {
       "id": "nes",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "tier": "game",
       "speaks": "module",
       "name": {
@@ -178,8 +178,8 @@
         "ru": "Денди (NES)"
       },
       "about": {
-        "en": "Plays your NES games (.nes files) with the keyboard or a gamepad, with sound and saves.",
-        "ru": "Играет в ваши игры для Денди (файлы .nes) с клавиатуры или геймпада, со звуком и сохранениями."
+        "en": "Plays your NES games (.nes, .unf, .unif and .zip files) with the keyboard or a gamepad, with sound and saves.",
+        "ru": "Играет в ваши игры для Денди (файлы .nes, .unf, .unif и .zip) с клавиатуры или геймпада, со звуком и сохранениями."
       },
       "author": "",
       "permissions": [
@@ -191,31 +191,31 @@
       "files": [
         {
           "target": "linux-arm64",
-          "url": "packages/nes/nes-1.0.0-linux-arm64.zip",
-          "size": 1404068,
-          "sha256": "1ad6ab6099a9bb7f6ec0e3c482739bfed25072addca144fb499d08479774a2e9",
-          "unpacked": 3760311
+          "url": "packages/nes/nes-1.1.0-linux-arm64.zip",
+          "size": 2238768,
+          "sha256": "d42e3edb1192dda52fa47cbb87d454b14a6db6c71c33790356753a9161f96a5b",
+          "unpacked": 5889759
         },
         {
           "target": "linux-x86_64",
-          "url": "packages/nes/nes-1.0.0-linux-x86_64.zip",
-          "size": 1458911,
-          "sha256": "e60920b10517d1cd538c5e0ccd96d4880bc84a8053d7adf74c1823a91129985a",
-          "unpacked": 4122008
+          "url": "packages/nes/nes-1.1.0-linux-x86_64.zip",
+          "size": 2349029,
+          "sha256": "79024d734b04f83cb7000f8195a3e0337d9714bc65a8a8107322c2797faf5a8f",
+          "unpacked": 6468728
         },
         {
           "target": "macos-arm64",
-          "url": "packages/nes/nes-1.0.0-macos-arm64.zip",
-          "size": 1310367,
-          "sha256": "0cf7badd9aa201e88ec515d6b14e4c4a41a0624d6aa0486b7e9f6b4bfa8b88a0",
-          "unpacked": 3659591
+          "url": "packages/nes/nes-1.1.0-macos-arm64.zip",
+          "size": 2146606,
+          "sha256": "35f1919bbbbaf4dba7c031a09ee0776096c39df8a6b7d39a01425a5e9fff3d0e",
+          "unpacked": 5790159
         },
         {
           "target": "macos-x86_64",
-          "url": "packages/nes/nes-1.0.0-macos-x86_64.zip",
-          "size": 1378779,
-          "sha256": "702a7ad4e2e3036f4267a0f63eb3308fa641dc83867fa512a39d38cbd7d68788",
-          "unpacked": 3795768
+          "url": "packages/nes/nes-1.1.0-macos-x86_64.zip",
+          "size": 2223734,
+          "sha256": "60650d5fb82484561bcbcc5c4888d91d5a8212920d6d6822096a96f559659e8f",
+          "unpacked": 5972248
         }
       ]
     }
