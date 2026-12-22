@@ -184,7 +184,7 @@
     },
     {
       "id": "nes",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tier": "game",
       "speaks": "module",
       "name": {
@@ -205,31 +205,78 @@
       "files": [
         {
           "target": "linux-arm64",
-          "url": "packages/nes/nes-1.1.0-linux-arm64.zip",
-          "size": 2238768,
-          "sha256": "d42e3edb1192dda52fa47cbb87d454b14a6db6c71c33790356753a9161f96a5b",
-          "unpacked": 5889759
+          "url": "packages/nes/nes-1.1.1-linux-arm64.zip",
+          "size": 2287560,
+          "sha256": "0ed7c2933e8ce29436429efffde9ed386e872b69cea94f99666cee2604433099",
+          "unpacked": 5995520
         },
         {
           "target": "linux-x86_64",
-          "url": "packages/nes/nes-1.1.0-linux-x86_64.zip",
-          "size": 2349029,
-          "sha256": "79024d734b04f83cb7000f8195a3e0337d9714bc65a8a8107322c2797faf5a8f",
-          "unpacked": 6468728
+          "url": "packages/nes/nes-1.1.1-linux-x86_64.zip",
+          "size": 2402180,
+          "sha256": "edbdb4dc32d23df3331bbf1e834bdf67b6028c788a8feff6b3d4a634be642a41",
+          "unpacked": 6585961
         },
         {
           "target": "macos-arm64",
-          "url": "packages/nes/nes-1.1.0-macos-arm64.zip",
-          "size": 2146606,
-          "sha256": "35f1919bbbbaf4dba7c031a09ee0776096c39df8a6b7d39a01425a5e9fff3d0e",
-          "unpacked": 5790159
+          "url": "packages/nes/nes-1.1.1-macos-arm64.zip",
+          "size": 2194060,
+          "sha256": "1e8ad936abfa0d5f62f08d6273fc11d456e34385684bede074f0e418bc6d7464",
+          "unpacked": 5890224
         },
         {
           "target": "macos-x86_64",
-          "url": "packages/nes/nes-1.1.0-macos-x86_64.zip",
-          "size": 2223734,
-          "sha256": "60650d5fb82484561bcbcc5c4888d91d5a8212920d6d6822096a96f559659e8f",
-          "unpacked": 5972248
+          "url": "packages/nes/nes-1.1.1-macos-x86_64.zip",
+          "size": 2276810,
+          "sha256": "fdb87319b773580b2acb4e7f45a408f17c717e376145d128035ebcffefd6eef3",
+          "unpacked": 6083961
+        }
+      ]
+    },
+    {
+      "id": "vm",
+      "version": "1.0.0",
+      "tier": "native",
+      "speaks": "module",
+      "name": {
+        "en": "Virtual machines",
+        "ru": "Виртуальные машины"
+      },
+      "about": {
+        "en": "Virtual machines in a tab: install a system from an ISO or open a ready disk, take snapshots and go back to them, type in a text from the clipboard.",
+        "ru": "Виртуальные машины во вкладке: поставить систему с ISO или открыть готовый диск, сделать снимок и вернуться к нему, вставить текст из буфера обмена."
+      },
+      "author": "",
+      "permissions": [
+        "files",
+        "audio",
+        "terminal",
+        "network",
+        "clipboard"
+      ],
+      "api": 1,
+      "api_minor": 4,
+      "files": [
+        {
+          "target": "linux-arm64",
+          "url": "packages/vm/vm-1.0.0-linux-arm64.zip",
+          "size": 17404482,
+          "sha256": "87ae8b1d364bdbcb8b53b627423cf31b4b3244b95dec44a5ed164df4f79c37f4",
+          "unpacked": 109779363
+        },
+        {
+          "target": "linux-x86_64",
+          "url": "packages/vm/vm-1.0.0-linux-x86_64.zip",
+          "size": 18412729,
+          "sha256": "8cdac5b3eee3eb626c783a135cfb8766ad8ca3c27b1cc7233e9a393eb30ca3f1",
+          "unpacked": 111027228
+        },
+        {
+          "target": "macos-arm64",
+          "url": "packages/vm/vm-1.0.0-macos-arm64.zip",
+          "size": 12668610,
+          "sha256": "63a207f3b61ad6b9207631b8135bb0d198e2607807cc167e8eefb80d0d78a6f1",
+          "unpacked": 97697397
         }
       ]
     }

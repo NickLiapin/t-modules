@@ -14,3 +14,8 @@ it lists, checking each file's sha256.
 
 Licence notices for the browser (Chromium/CEF) and the player (libmpv, FFmpeg —
 LGPL, with where to get their source) are inside each package.
+
+The virtual machines (`vm`) carry QEMU (GPL-2.0) with four small patches of
+ours. All its sources, the patches and the build script are the archive
+`vm-engine-sources-….tar` attached to the Release; the package's NOTICE.txt
+names the one it was built from.
