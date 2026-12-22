@@ -60,7 +60,7 @@
     },
     {
       "id": "player",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "native",
       "speaks": "player",
       "name": {
@@ -81,23 +81,30 @@
       "files": [
         {
           "target": "linux-arm64",
-          "url": "packages/player/player-1.0.0-linux-arm64.zip",
-          "size": 13421471,
-          "sha256": "361db88736f62843f79ec313691ae346818ae4fcaa437732365d11a0b1d53f55",
-          "unpacked": 27763649
+          "url": "packages/player/player-1.0.1-linux-arm64.zip",
+          "size": 13432137,
+          "sha256": "d2185c0bae935d09d64e22beb487100215e8bde68a4c8f1c8ec8d2372c26b0a5",
+          "unpacked": 27818324
+        },
+        {
+          "target": "linux-x86_64",
+          "url": "packages/player/player-1.0.1-linux-x86_64.zip",
+          "size": 16504486,
+          "sha256": "49e7b40268e20215ab77bbc98dd51a892a82699b4d1003e6652901663c399e8c",
+          "unpacked": 38093054
         },
         {
           "target": "macos-arm64",
-          "url": "packages/player/player-1.0.0-macos-arm64.zip",
-          "size": 13669421,
-          "sha256": "ac20081f15450e5b983dda56763fca0ee33e9eb3fd0b4fb6239592e618b18630",
-          "unpacked": 28575924
+          "url": "packages/player/player-1.0.1-macos-arm64.zip",
+          "size": 13678901,
+          "sha256": "181ddb55272b5976f50b0a3406f54fc1b2f388238ef93db5dac8304b595038e3",
+          "unpacked": 28634558
         }
       ]
     },
     {
       "id": "browser",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "native",
       "speaks": "browser",
       "name": {
@@ -118,17 +125,24 @@
       "files": [
         {
           "target": "linux-arm64",
-          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.0-linux-arm64.zip",
-          "size": 165737635,
-          "sha256": "d7c11358f5c5542d79e4ac80e3caf75dc103624db60c0f50a42897bc829a4509",
-          "unpacked": 377544475
+          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.1-linux-arm64.zip",
+          "size": 165755324,
+          "sha256": "7bb2d07715fbf9eb3448b7de5f40dd7f19461c70d1632b277aebcfcc46abf673",
+          "unpacked": 377642835
+        },
+        {
+          "target": "linux-x86_64",
+          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.1-linux-x86_64.zip",
+          "size": 166951449,
+          "sha256": "deb1b5910108df07f60965e6f124fb538c86a38485336b7a4c8c724fe936c5ea",
+          "unpacked": 377654139
         },
         {
           "target": "macos-arm64",
-          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.0-macos-arm64.zip",
-          "size": 161298668,
-          "sha256": "74819b92758668478e0f6c00066082fdc81197f11dcfc50373efe49a309eb0a8",
-          "unpacked": 365067932
+          "url": "https://github.com/NickLiapin/t-modules/releases/download/modules-2026-12/browser-1.0.1-macos-arm64.zip",
+          "size": 161239734,
+          "sha256": "7ae199dd4f164eeebe230cf072be147aaba0598a43b6d7a8e3692a7f2357dba7",
+          "unpacked": 364897965
         }
       ]
     },
