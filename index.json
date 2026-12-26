@@ -235,7 +235,7 @@
     },
     {
       "id": "vm",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "tier": "native",
       "speaks": "module",
       "name": {
@@ -259,24 +259,24 @@
       "files": [
         {
           "target": "linux-arm64",
-          "url": "packages/vm/vm-1.0.0-linux-arm64.zip",
-          "size": 17404482,
-          "sha256": "87ae8b1d364bdbcb8b53b627423cf31b4b3244b95dec44a5ed164df4f79c37f4",
-          "unpacked": 109779363
+          "url": "packages/vm/vm-1.0.1-linux-arm64.zip",
+          "size": 17441464,
+          "sha256": "1e3a394d7532eaa78ddf4cfbbb91eda49c80b78bdba1f370c217b8e98c822eea",
+          "unpacked": 109840419
         },
         {
           "target": "linux-x86_64",
-          "url": "packages/vm/vm-1.0.0-linux-x86_64.zip",
-          "size": 18412729,
-          "sha256": "8cdac5b3eee3eb626c783a135cfb8766ad8ca3c27b1cc7233e9a393eb30ca3f1",
-          "unpacked": 111027228
+          "url": "packages/vm/vm-1.0.1-linux-x86_64.zip",
+          "size": 18449131,
+          "sha256": "81bb0ffbec11c2bba6d33a2cc4e216b80f7204293fd9e4d3d455001ad48f4a93",
+          "unpacked": 111096604
         },
         {
           "target": "macos-arm64",
-          "url": "packages/vm/vm-1.0.0-macos-arm64.zip",
-          "size": 12668610,
-          "sha256": "63a207f3b61ad6b9207631b8135bb0d198e2607807cc167e8eefb80d0d78a6f1",
-          "unpacked": 97697397
+          "url": "packages/vm/vm-1.0.1-macos-arm64.zip",
+          "size": 12702067,
+          "sha256": "165d863181aa6b96b49c9829d36ac6857d36092558784b5c3c56ce9df6a05e10",
+          "unpacked": 97763525
         }
       ]
     }
